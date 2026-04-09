@@ -1,0 +1,9 @@
+2026/04/10-04:24:27.383 2b10 Reusing MANIFEST D:\Lord\Download\LaunchEd\.edge-headless\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/04/10-04:24:27.384 2b10 Recovering log #4
+2026/04/10-04:24:27.386 2b10 Level-0 table #6: started
+2026/04/10-04:24:27.393 2b10 Level-0 table #6: 682208 bytes OK
+2026/04/10-04:24:27.394 2b10 Recovering log #5
+2026/04/10-04:24:27.394 2b10 Reusing old log D:\Lord\Download\LaunchEd\.edge-headless\Default\EdgeCoupons/coupons_data.db/000005.log 
+2026/04/10-04:24:27.399 2b10 Delete type=0 #4
+2026/04/10-04:24:27.403 ff8 Level-0 table #8: started
+2026/04/10-04:24:27.407 ff8 Level-0 table #8: 682208 bytes OK
